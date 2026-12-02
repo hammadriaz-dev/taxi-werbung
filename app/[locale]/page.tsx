@@ -97,6 +97,51 @@ export default function HomePage({ params }: { params: { locale: string } }) {
         </div>
       </section>
 
+      {/* porta! Möbel — directly after "Unsere Kunden", before the Hall of Fame.
+          Two full-width photos stacked on mobile and desktop. */}
+      <section id="porta-moebel" className="bg-ink border-b border-cream/10">
+        <div className="max-w-content mx-auto px-5 md:px-8 py-16 md:py-24">
+          <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.2em] text-amber">
+            {dict.portaSection.eyebrow}
+          </p>
+          <h2 className="mt-3 font-display text-4xl md:text-6xl font-extrabold leading-tight text-cream">
+            {dict.portaSection.title}
+          </h2>
+
+          <div className="mt-10 md:mt-14 flex flex-col gap-10 md:gap-14">
+            <figure>
+              <div className="relative aspect-[4/3] md:aspect-[16/9] w-full overflow-hidden rounded-3xl border border-cream/10">
+                <Image
+                  src={media.portaWorkshop}
+                  alt={dict.portaSection.workshopAlt}
+                  fill
+                  sizes="(min-width: 1200px) 1152px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="mt-4 text-base md:text-lg font-medium text-cream/85">
+                {dict.portaSection.workshopCaption}
+              </figcaption>
+            </figure>
+
+            <figure>
+              <div className="relative aspect-[19/10] w-full overflow-hidden rounded-3xl border border-cream/10">
+                <Image
+                  src={media.portaFinished}
+                  alt={dict.portaSection.finishedAlt}
+                  fill
+                  sizes="(min-width: 1200px) 1152px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="mt-4 text-base md:text-lg font-medium text-cream/85">
+                {dict.portaSection.finishedCaption}
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
       {/* Hall of Fame — its own premium section directly after the client names.
           Placeholder entries (containing "BENÖTIGT" / "NEEDED") stay hidden. */}
       {(() => {

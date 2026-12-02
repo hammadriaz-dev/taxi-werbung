@@ -6,6 +6,8 @@ export const media = {
   // Client's original flattened logo lockup (kept for reference / other uses)
   logoStacked: "/images/logo-stacked.png",
   homeHero: "/images/hero-taxi.png",
+  portaWorkshop: "/images/references/installation-workshop.jpg",
+  portaFinished: "/images/references/porta-3.jpg",
   homeFeature: "/images/feature-door-panel.png",
   aboutHero: "/images/references/installation-workshop.jpg",
   contactHero: "/images/references/umwelt-taxi.jpg",

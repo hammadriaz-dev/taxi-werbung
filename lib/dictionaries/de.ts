@@ -239,6 +239,14 @@ const de = {
     showreelDe: "Showreel Taxiwerbung auf Deutsch",
     showreelEn: "Showreel Taxiwerbung auf Englisch",
   },
+  portaSection: {
+    eyebrow: "REFERENZ",
+    title: "porta! Möbel",
+    workshopCaption: "Montage der Folien",
+    workshopAlt: "Mitarbeiter bekleben in einer Werkstatthalle Taxis mit blau-weißer porta!-Werbefolie",
+    finishedCaption: "Das fertige Fahrzeug",
+    finishedAlt: "porta! Möbel Taxi bei Nacht mit beleuchtetem Taxidach und blauer porta!-Werbung „Der Möbelgigant in Potsdam“",
+  },
   makingOf: {
     imageAlt: "Mitarbeiter bekleben in einer Werkstatthalle Taxis mit blau-weißer porta!-Werbefolie",
     imageBadge: "Echte Kampagnen. Echte Sichtbarkeit.",

@@ -241,6 +241,14 @@ const en: Dictionary = {
     showreelDe: "Taxi advertising showreel in German",
     showreelEn: "Taxi advertising showreel in English",
   },
+  portaSection: {
+    eyebrow: "REFERENCE",
+    title: "porta! Möbel",
+    workshopCaption: "Foil application",
+    workshopAlt: "Staff applying blue and white porta! advertising film to taxis in a workshop hall",
+    finishedCaption: "The finished vehicle",
+    finishedAlt: "porta! Möbel taxi at night with illuminated roof sign and blue porta! advertising “Der Möbelgigant in Potsdam”",
+  },
   makingOf: {
     imageAlt: "Staff applying blue and white porta! advertising film to taxis in a workshop hall",
     imageBadge: "Real campaigns. Real visibility.",
