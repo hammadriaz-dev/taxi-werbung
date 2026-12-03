@@ -2,10 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import type { Dictionary } from "@/lib/dictionaries/de";
 import LanguageSwitcher from "./LanguageSwitcher";
-import { media } from "@/lib/media";
 
 export default function Header({ locale, dict }: { locale: string; dict: Dictionary }) {
   const [open, setOpen] = useState(false);
@@ -19,20 +17,12 @@ export default function Header({ locale, dict }: { locale: string; dict: Diction
   return (
     <header className="sticky top-0 z-50 border-b border-amber/20 bg-ink">
       <div className="max-w-content mx-auto flex items-center justify-between px-5 py-2.5 md:px-8">
-        <Link href={`/${locale}`} className="flex flex-col items-center shrink-0 gap-0.5">
-          <Image
-            src={media.logoIcon}
-            alt="Taxi-Werbung.org"
-            width={591}
-            height={480}
-            className="h-8 md:h-9 w-auto"
-            priority
-          />
-          <span className="leading-none text-center">
-            <span className="block font-display text-[13px] md:text-sm font-extrabold tracking-tight text-cream">
-              TAXI-WERBUNG<span className="text-amber">.ORG</span>
+        <Link href={`/${locale}`} aria-label="Taxi-Werbung.org" className="flex flex-col items-start shrink-0">
+          <span className="leading-none">
+            <span className="block font-display text-base md:text-lg font-extrabold tracking-tight text-amber">
+              TAXI-WERBUNG.ORG
             </span>
-            <span className="block text-[9px] font-semibold uppercase tracking-[0.12em] text-amber">
+            <span className="mt-1 block text-[10px] md:text-[11px] font-semibold uppercase tracking-[0.12em] text-amber">
               Taxi advertising
             </span>
           </span>

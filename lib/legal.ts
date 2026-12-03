@@ -17,29 +17,29 @@ const imprintDe: LegalPage = {
   metaTitle: "Impressum | Taxi-Werbung.org",
   metaDescription: "Impressum und Anbieterkennzeichnung von Taxi-Werbung.org gemäß § 5 DDG.",
   title: "Impressum",
-  updated: "Stand: September 2026",
+  updated: "Stand: Dezember 2026",
   sections: [
     {
-      heading: "Angaben gemäß § 5 DDG",
+      heading: "Beratung, Ausführung und Werbung",
+      paragraphs: [
+        "Taxi-Werbung.org",
+        "Telefon: +49 152 58565656",
+        "E-Mail: info@taxi-werbung.org",
+        "Website: taxi-werbung.org",
+      ],
+    },
+    {
+      heading: "Vertragsabwicklung und Anbieter im Sinne von § 5 DDG",
       paragraphs: [
         "Euro Verkehrs-Werbung GmbH",
         "Bultmannsort 55",
         "49453 Wetschen",
         "Deutschland",
-        "Vertreten durch: Detlef Zeich (Geschäftsführer)",
-        "Telefon: 015258565656",
-        "E-Mail: info@taxi-werbung.org",
-        "Internet: https://taxi-werbung.org",
-        "Für weitere Informationen: info@taxi-werbung.org",
-        "Das Marketing dieser Website wird über taxi-werbung.org geführt.",
+        "Vertreten durch den Geschäftsführer: Detlef Zeich",
         "Registergericht: Amtsgericht Walsrode",
         "Registernummer: HRB 209818",
-        "Umsatzsteuer-ID: DE348414485",
+        "USt-IdNr.: DE348414485",
       ],
-    },
-    {
-      heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
-      paragraphs: ["Detlef Zeich, Bultmannsort 55, 49453 Wetschen"],
     },
   ],
 };
@@ -48,31 +48,29 @@ const imprintEn: LegalPage = {
   metaTitle: "Imprint | Taxi-Werbung.org",
   metaDescription: "Legal notice (Impressum) for Taxi-Werbung.org, as required under German law (§ 5 DDG).",
   title: "Imprint",
-  updated: "Last updated: September 2026",
-  translationNote:
-    "This is a courtesy English translation. The German version is the legally binding one.",
+  updated: "Last updated: December 2026",
   sections: [
     {
-      heading: "Information pursuant to § 5 DDG",
+      heading: "Consulting, Execution and Advertising",
+      paragraphs: [
+        "Taxi-Werbung.org",
+        "Phone: +49 152 58565656",
+        "Email: info@taxi-werbung.org",
+        "Website: taxi-werbung.org",
+      ],
+    },
+    {
+      heading: "Contract Processing and Provider pursuant to Section 5 DDG (German Digital Services Act)",
       paragraphs: [
         "Euro Verkehrs-Werbung GmbH",
         "Bultmannsort 55",
         "49453 Wetschen",
         "Germany",
-        "Represented by: Detlef Zeich (Managing Director)",
-        "Phone: 015258565656",
-        "Email: info@taxi-werbung.org",
-        "Website: https://taxi-werbung.org",
-        "For further information: info@taxi-werbung.org",
-        "Marketing for this website is managed via taxi-werbung.org.",
-        "Register court: Amtsgericht Walsrode",
-        "Register number: HRB 209818",
+        "Represented by the Managing Director: Detlef Zeich",
+        "Register Court: Amtsgericht Walsrode",
+        "Registration Number: HRB 209818",
         "VAT ID: DE348414485",
       ],
-    },
-    {
-      heading: "Responsible for content pursuant to § 18 (2) MStV",
-      paragraphs: ["Detlef Zeich, Bultmannsort 55, 49453 Wetschen"],
     },
   ],
 };
@@ -81,124 +79,70 @@ const privacyDe: LegalPage = {
   metaTitle: "Datenschutzerklärung | Taxi-Werbung.org",
   metaDescription: "Datenschutzerklärung von Taxi-Werbung.org gemäß DSGVO.",
   title: "Datenschutzerklärung",
-  updated: "Stand: Juli 2026",
+  updated: "Stand: Dezember 2026",
   sections: [
-    {
-      heading: "Datenschutz auf einen Blick",
-      paragraphs: [
-        "Der Schutz Ihrer personenbezogenen Daten ist uns ein wichtiges Anliegen. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.",
-        "Die Nutzung dieser Website ist grundsätzlich ohne Angabe personenbezogener Daten möglich. Soweit personenbezogene Daten (z. B. Name, E-Mail-Adresse oder Telefonnummer) erhoben werden, erfolgt dies stets auf freiwilliger Basis.",
-      ],
-    },
     {
       heading: "Verantwortlicher",
       paragraphs: [
+        "Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:",
         "Euro Verkehrs-Werbung GmbH",
         "Bultmannsort 55",
         "49453 Wetschen",
         "Deutschland",
         "Vertreten durch den Geschäftsführer: Detlef Zeich",
-        "Telefon: +49 152 58 565 656",
+        "Telefon: +49 152 58565656",
         "E-Mail: info@taxi-werbung.org",
-        "Internet: https://taxi-werbung.org",
       ],
     },
     {
-      heading: "Hosting",
+      heading: "Hosting und Zugriffsdaten (Server-Logfiles)",
       paragraphs: [
-        "Beim Besuch dieser Website werden automatisch Informationen durch den Hosting-Anbieter in sogenannten Server-Logfiles gespeichert. Hierzu können insbesondere gehören:",
+        "Beim Aufrufen dieser Website werden durch den technischen Hosting-Dienstleister automatisch Informationen erfasst, die Ihr Browser übermittelt (sogenannte Server-Logfiles). Dies sind insbesondere:",
       ],
       list: [
-        "IP-Adresse",
+        "IP-Adresse des anfragenden Endgeräts",
         "Datum und Uhrzeit des Zugriffs",
-        "Browsertyp und Browserversion",
-        "Betriebssystem",
-        "Referrer-URL",
-        "aufgerufene Seiten",
+        "Name und URL der abgerufenen Seite",
+        "Verwendeter Browser und Betriebssystem",
       ],
     },
     {
       heading: "",
       paragraphs: [
-        "Diese Daten dienen ausschließlich dem sicheren und störungsfreien Betrieb der Website sowie der technischen Fehleranalyse.",
-        "Für die Registrierung und Verwaltung unserer Domain nutzen wir den Anbieter Hostinger International Ltd., 61 Lordou Vironos Street, 6023 Larnaca, Zypern. Weitere Informationen zum Datenschutz bei Hostinger finden Sie unter: https://www.hostinger.de/datenschutzrichtlinie",
+        "Diese Daten sind technisch erforderlich, um die Website stabil und sicher auszuliefern. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren Bereitstellung der Website). Eine Zusammenführung dieser Daten mit anderen Datenquellen findet nicht statt.",
       ],
     },
     {
-      heading: "Kontaktaufnahme",
+      heading: "Kontaktaufnahme per E-Mail, Telefon oder Kontaktformular",
       paragraphs: [
-        "Wenn Sie uns per E-Mail kontaktieren, werden die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung Ihrer Anfrage verwendet.",
-        "Eine Weitergabe an Dritte erfolgt nicht, sofern keine gesetzliche Verpflichtung besteht.",
-      ],
-    },
-    {
-      heading: "Kontaktformular",
-      paragraphs: [
-        "Sofern auf dieser Website ein Kontaktformular verwendet wird, werden die dort eingegebenen Daten ausschließlich zur Bearbeitung Ihrer Anfrage verarbeitet.",
-        "Die Daten werden nicht ohne Ihre Einwilligung an Dritte weitergegeben.",
-      ],
-    },
-    {
-      heading: "Videos",
-      paragraphs: [
-        "Auf dieser Website können Videos eingebunden sein.",
-        "Werden die Videos direkt von unserem Server bereitgestellt, erfolgt beim Abspielen keine Datenübertragung an externe Videoplattformen wie YouTube oder Vimeo.",
-      ],
-    },
-    {
-      heading: "Cookies",
-      paragraphs: [
-        "Diese Website verwendet ausschließlich technisch notwendige Cookies, sofern dies für den Betrieb der Website erforderlich ist.",
-        "Sollten künftig Analyse- oder Marketing-Cookies eingesetzt werden, erfolgt dies nur nach vorheriger Einwilligung.",
-      ],
-    },
-    {
-      heading: "Rechtsgrundlagen der Verarbeitung",
-      paragraphs: [
-        "Die Verarbeitung personenbezogener Daten erfolgt auf Grundlage der Datenschutz-Grundverordnung (DSGVO), insbesondere nach:",
-      ],
-      list: [
-        "Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)",
-        "Art. 6 Abs. 1 lit. b DSGVO (Vertrag bzw. Vertragsanbahnung)",
-        "Art. 6 Abs. 1 lit. c DSGVO (gesetzliche Verpflichtung)",
-        "Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse)",
+        "Wenn Sie uns per E-Mail, Telefon oder über ein auf der Website bereitgestelltes Formular kontaktieren, werden Ihre angegebenen Daten (z. B. Name, Unternehmen, E-Mail-Adresse, Telefonnummer sowie Ihr Anliegen) zum Zweck der Bearbeitung Ihrer Anfrage und für mögliche Anschlussfragen gespeichert und verarbeitet.",
+        "Rechtsgrundlage hierfür ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen oder Vertragserfüllung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der effizienten Bearbeitung geschäftlicher Anfragen). Diese Daten geben wir nicht ohne Ihre Einwilligung an unbeteiligte Dritte weiter.",
       ],
     },
     {
       heading: "Speicherdauer",
       paragraphs: [
-        "Personenbezogene Daten werden nur so lange gespeichert, wie dies zur Bearbeitung Ihrer Anfrage oder aufgrund gesetzlicher Aufbewahrungspflichten erforderlich ist.",
+        "Wir speichern personenbezogene Daten nur so lange, wie es für die Bearbeitung Ihrer Anfrage oder zur Erfüllung gesetzlicher Aufbewahrungspflichten erforderlich ist.",
       ],
     },
     {
-      heading: "Ihre Rechte",
-      paragraphs: ["Sie haben jederzeit das Recht auf:"],
+      heading: "Ihre Rechte als betroffene Person",
+      paragraphs: [
+        "Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf:",
+      ],
       list: [
-        "Auskunft über Ihre gespeicherten Daten,",
-        "Berichtigung unrichtiger Daten,",
-        "Löschung Ihrer Daten,",
-        "Einschränkung der Verarbeitung,",
-        "Datenübertragbarkeit,",
-        "Widerspruch gegen die Verarbeitung,",
-        "Widerruf einer erteilten Einwilligung.",
+        "Auskunft über Ihre bei uns gespeicherten personenbezogenen Daten (Art. 15 DSGVO)",
+        "Berichtigung unrichtiger Daten (Art. 16 DSGVO)",
+        "Löschung Ihrer Daten, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen (Art. 17 DSGVO)",
+        "Einschränkung der Verarbeitung (Art. 18 DSGVO)",
+        "Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)",
+        "Datenübertragbarkeit (Art. 20 DSGVO)",
       ],
     },
     {
-      heading: "Beschwerderecht",
+      heading: "",
       paragraphs: [
-        "Sie haben das Recht, sich bei einer Datenschutzaufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren.",
-      ],
-    },
-    {
-      heading: "Datensicherheit",
-      paragraphs: [
-        "Wir setzen technische und organisatorische Sicherheitsmaßnahmen ein, um Ihre Daten vor Verlust, Manipulation oder unbefugtem Zugriff zu schützen.",
-      ],
-    },
-    {
-      heading: "Änderungen dieser Datenschutzerklärung",
-      paragraphs: [
-        "Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie den jeweils aktuellen rechtlichen Anforderungen entspricht oder Änderungen unserer Leistungen berücksichtigt.",
+        "Zudem steht Ihnen ein Beschwerderecht bei der zuständigen Datenschutz-Aufsichtsbehörde zu.",
       ],
     },
   ],
@@ -206,128 +150,72 @@ const privacyDe: LegalPage = {
 
 const privacyEn: LegalPage = {
   metaTitle: "Privacy Policy | Taxi-Werbung.org",
-  metaDescription: "Privacy policy for Taxi-Werbung.org in accordance with the GDPR.",
+  metaDescription: "Privacy policy of Taxi-Werbung.org in accordance with the GDPR.",
   title: "Privacy Policy",
-  updated: "Last updated: July 2026",
-  translationNote:
-    "This is a courtesy English translation. The German version is the legally binding one.",
+  updated: "Last updated: December 2026",
   sections: [
     {
-      heading: "1. Data protection at a glance",
+      heading: "Controller",
       paragraphs: [
-        "Protecting your personal data is important to us. We treat your personal data as confidential and in accordance with statutory data protection regulations and this privacy policy.",
-        "This website can generally be used without providing personal data. Where personal data (e.g. name, email address, or phone number) is collected, this is always done on a voluntary basis.",
-      ],
-    },
-    {
-      heading: "2. Controller",
-      paragraphs: [
+        "The controller responsible for data processing on this website within the meaning of the General Data Protection Regulation (GDPR) is:",
         "Euro Verkehrs-Werbung GmbH",
         "Bultmannsort 55",
         "49453 Wetschen",
         "Germany",
-        "Contact: Ralf Klimmeck",
-        "Phone: +49 152 58 565 656",
+        "Represented by the Managing Director: Detlef Zeich",
+        "Phone: +49 152 58565656",
         "Email: info@taxi-werbung.org",
-        "Website: https://taxi-werbung.org",
       ],
     },
     {
-      heading: "3. Hosting",
+      heading: "Hosting and Access Data (Server Log Files)",
       paragraphs: [
-        "When you visit this website, information is automatically stored by our hosting provider in what are known as server log files. This may include in particular:",
+        "When you visit this website, the technical hosting provider automatically collects information transmitted by your browser (so-called server log files). This includes in particular:",
       ],
       list: [
-        "IP address",
-        "date and time of access",
-        "browser type and version",
-        "operating system",
-        "referrer URL",
-        "pages accessed",
+        "IP address of the requesting device",
+        "Date and time of access",
+        "Name and URL of the accessed page",
+        "Browser and operating system used",
       ],
     },
     {
       heading: "",
       paragraphs: [
-        "This data is used exclusively to ensure the secure, uninterrupted operation of the website and for technical error analysis.",
-        "We use Hostinger International Ltd., 61 Lordou Vironos Street, 6023 Larnaca, Cyprus, to register and manage our domain. Further information on data protection at Hostinger is available at: https://www.hostinger.com/privacy-policy",
+        "This data is technically required to deliver the website stably and securely. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in providing a secure website). This data is not merged with other data sources.",
       ],
     },
     {
-      heading: "4. Contacting us",
+      heading: "Contact by Email, Phone, or Contact Form",
       paragraphs: [
-        "If you contact us by email, the data you provide will be used exclusively to process your enquiry.",
-        "This data will not be shared with third parties unless we are legally obliged to do so.",
+        "If you contact us by email, phone, or via a form provided on the website, the details you provide (e.g., name, company, email address, phone number, and your inquiry) will be stored and processed for the purpose of handling your request and any follow-up questions.",
+        "The legal basis for this is Art. 6(1)(b) GDPR (pre-contractual measures or performance of a contract) or Art. 6(1)(f) GDPR (legitimate interest in efficiently handling business inquiries). We do not pass this data on to unauthorized third parties without your consent.",
       ],
     },
     {
-      heading: "5. Contact form",
+      heading: "Retention Period",
       paragraphs: [
-        "Where a contact form is used on this website, the data entered there is processed exclusively to handle your enquiry.",
-        "This data will not be shared with third parties without your consent.",
+        "We store personal data only for as long as necessary to process your inquiry or to comply with statutory retention obligations.",
       ],
     },
     {
-      heading: "6. Videos",
+      heading: "Your Rights as a Data Subject",
       paragraphs: [
-        "This website may include embedded videos.",
-        "Where videos are served directly from our own server, no data is transmitted to external video platforms such as YouTube or Vimeo during playback.",
-      ],
-    },
-    {
-      heading: "7. Cookies",
-      paragraphs: [
-        "This website uses only technically necessary cookies, where required for the website to function.",
-        "Should analytics or marketing cookies be used in future, this will only take place with your prior consent.",
-      ],
-    },
-    {
-      heading: "8. Legal basis for processing",
-      paragraphs: [
-        "Personal data is processed on the basis of the General Data Protection Regulation (GDPR), in particular pursuant to:",
+        "Under applicable legal provisions, you have the right at any time to:",
       ],
       list: [
-        "Art. 6 (1)(a) GDPR (consent)",
-        "Art. 6 (1)(b) GDPR (contract or pre-contractual measures)",
-        "Art. 6 (1)(c) GDPR (legal obligation)",
-        "Art. 6 (1)(f) GDPR (legitimate interest)",
+        "Obtain information about your personal data stored by us (Art. 15 GDPR)",
+        "Rectification of inaccurate data (Art. 16 GDPR)",
+        "Erasure of your data, unless statutory retention obligations prevent this (Art. 17 GDPR)",
+        "Restriction of processing (Art. 18 GDPR)",
+        "Object to processing (Art. 21 GDPR)",
+        "Data portability (Art. 20 GDPR)",
       ],
     },
     {
-      heading: "9. Storage period",
+      heading: "",
       paragraphs: [
-        "Personal data is only stored for as long as is necessary to process your enquiry or as required by statutory retention obligations.",
-      ],
-    },
-    {
-      heading: "10. Your rights",
-      paragraphs: ["You have the right, at any time, to:"],
-      list: [
-        "obtain information about your stored data,",
-        "have inaccurate data corrected,",
-        "have your data deleted,",
-        "restrict processing,",
-        "data portability,",
-        "object to processing,",
-        "withdraw any consent given.",
-      ],
-    },
-    {
-      heading: "11. Right to lodge a complaint",
-      paragraphs: [
-        "You have the right to lodge a complaint with a data protection supervisory authority regarding the processing of your personal data.",
-      ],
-    },
-    {
-      heading: "12. Data security",
-      paragraphs: [
-        "We use technical and organizational security measures to protect your data against loss, manipulation, or unauthorized access.",
-      ],
-    },
-    {
-      heading: "13. Changes to this privacy policy",
-      paragraphs: [
-        "We reserve the right to update this privacy policy so that it always complies with current legal requirements or to reflect changes to our services.",
+        "You also have the right to lodge a complaint with the competent data protection supervisory authority.",
       ],
     },
   ],

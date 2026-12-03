@@ -241,7 +241,7 @@ export default function HomePage({ params }: { params: { locale: string } }) {
           <figure className="mt-10">
             <div className="relative w-full aspect-[4/3] md:aspect-[16/9] overflow-hidden rounded-3xl">
               <Image
-                src={media.references.find((r) => r.name === "Kampagnen-Installation")?.src || media.references[10].src}
+                src={media.references.find((r) => r.name === "Kampagnen-Installation")?.src || media.references[9].src}
                 alt={dict.makingOf.imageAlt}
                 fill
                 sizes="100vw"
