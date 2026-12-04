@@ -1,17 +1,18 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
-
 const LEAD_INBOX = "info@taxi-werbung.org";
 
 type LeadPayload = {
-  company: string;
-  contactName: string;
-  email: string;
+  name?: string;
   phone?: string;
-  message?: string;
+  website?: string;
+  cities?: string;
+  taxis?: string;
   locale?: string;
 };
+
+const clean = (v: unknown, max = 300) => String(v ?? "").trim().slice(0, max);
 
 export async function POST(request: Request) {
   let data: LeadPayload;
@@ -21,11 +22,16 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: "invalid_json" }, { status: 400 });
   }
 
-  const { company, contactName, email, phone, message, locale } = data;
+  // Only name and phone number are required — everything else is optional so
+  // prospects can submit with as little effort as possible.
+  const name = clean(data.name, 120);
+  const phone = clean(data.phone, 60);
+  const website = clean(data.website);
+  const cities = clean(data.cities);
+  const taxis = clean(data.taxis, 60);
+  const locale = clean(data.locale, 5) || "de";
 
-  // Only company, contact person, and email are required — phone and message are optional,
-  // matching the shortened form (city removed) to keep the barrier to submitting as low as possible.
-  if (!company || !contactName || !email) {
+  if (!name || phone.replace(/\D/g, "").length < 5) {
     return NextResponse.json({ ok: false, error: "missing_fields" }, { status: 400 });
   }
 
@@ -40,25 +46,23 @@ export async function POST(request: Request) {
   const escapeHtml = (s: string) =>
     s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-  const subject = `Neue Anfrage von ${company} — Taxi-Werbung.org`;
+  const subject = `Neue Anfrage von ${name} — Taxi-Werbung.org`;
   const html = `
     <h2>Neue Kontaktanfrage</h2>
-    <p><strong>Firma:</strong> ${escapeHtml(company)}</p>
-    <p><strong>Ansprechpartner:</strong> ${escapeHtml(contactName)}</p>
-    <p><strong>E-Mail:</strong> ${escapeHtml(email)}</p>
-    <p><strong>Telefon:</strong> ${escapeHtml(phone || "-")}</p>
-    <p><strong>Nachricht:</strong><br/>${escapeHtml(message || "-").replace(/\n/g, "<br/>")}</p>
-    <p><small>Sprache: ${escapeHtml(locale || "de")}</small></p>
+    <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+    <p><strong>Telefon:</strong> <a href="tel:${escapeHtml(phone.replace(/[^\d+]/g, ""))}">${escapeHtml(phone)}</a></p>
+    <p><strong>Webseite:</strong> ${escapeHtml(website || "-")}</p>
+    <p><strong>Gewünschte Städte:</strong> ${escapeHtml(cities || "-")}</p>
+    <p><strong>Gewünschte Anzahl Taxis:</strong> ${escapeHtml(taxis || "-")}</p>
+    <p><small>Sprache: ${escapeHtml(locale)}</small></p>
   `;
 
   try {
     const result = await resend.emails.send({
-      // taxi-werbung.org is verified in Resend, so sending from an address on
-      // this domain removes the shared sandbox sender's "only send to your own
-      // email" restriction and lets mail reach info@taxi-werbung.org directly.
+      // taxi-werbung.org is verified in Resend, so mail sent from this domain
+      // reaches info@taxi-werbung.org directly.
       from: "Taxi-Werbung.org Website <noreply@taxi-werbung.org>",
       to: LEAD_INBOX,
-      replyTo: email,
       subject,
       html,
     });
