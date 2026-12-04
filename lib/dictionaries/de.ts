@@ -478,11 +478,12 @@ const de = {
   contact: {
     heading: "Kontaktieren Sie uns",
     kicker: "Für Taxiwerbung",
-    heroAlt: "Umwelt-Taxi mit Erdgas-Werbung vor dem InterContinental Berlin",
+    heroAlt: "Taxi mit Next-Door-Fitness-Türwerbung „Next Door – Dein Gym mittendrin“ im Stadtverkehr",
     intro: "Erzählen Sie uns kurz von Ihrem Vorhaben. Wir melden uns mit einem passenden Angebot.",
     form: {
       name: "Name",
       phone: "Telefonnummer",
+      websitePlaceholder: "www.ihre-website.de",
       website: "Webseite",
       cities: "Gewünschte Städte",
       taxis: "Gewünschte Anzahl Taxis",

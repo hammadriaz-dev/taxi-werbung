@@ -480,11 +480,12 @@ const en: Dictionary = {
   contact: {
     heading: "Contact Us",
     kicker: "For taxi advertising",
-    heroAlt: "Umwelt-Taxi with natural gas advertising in front of the InterContinental Berlin",
+    heroAlt: "Taxi with Next Door Fitness door advertising “Next Door – Dein Gym mittendrin” in city traffic",
     intro: "Tell us a little about your project. We'll get back to you with a tailored quote.",
     form: {
       name: "Name",
       phone: "Phone number",
+      websitePlaceholder: "www.your-website.com",
       website: "Website",
       cities: "Desired cities",
       taxis: "Number of taxis requested",

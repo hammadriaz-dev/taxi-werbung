@@ -34,7 +34,7 @@ export default function AboutPage({ params }: { params: { locale: string } }) {
           />
         </div>
         <figcaption className="mt-3 text-sm font-semibold text-ink">
-          {dict.references.gridLabels[10]}
+          {dict.references.gridLabels[9]}
         </figcaption>
       </figure>
 

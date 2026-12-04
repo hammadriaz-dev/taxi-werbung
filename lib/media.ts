@@ -10,7 +10,7 @@ export const media = {
   portaFinished: "/images/references/porta-3.jpg",
   homeFeature: "/images/feature-door-panel.png",
   aboutHero: "/images/references/installation-workshop.jpg",
-  contactHero: "/images/references/umwelt-taxi.jpg",
+  contactHero: "/images/references/next-door-taxi.jpg",
 
   // Hero video (kept exactly as supplied by the client, no processing)
   heroVideo: "/videos/berlin-taxi.mp4",

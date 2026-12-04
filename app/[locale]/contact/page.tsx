@@ -34,7 +34,7 @@ export default function ContactPage({ params }: { params: { locale: string } }) 
               />
             </div>
             <figcaption className="mt-3 text-sm font-semibold text-ink">
-              {dict.references.gridLabels[9]}
+              {dict.references.gridLabels[0]}
             </figcaption>
           </figure>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-amberDark">{c.kicker}</p>

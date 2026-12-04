@@ -67,7 +67,7 @@ export default function LeadForm({ dict, locale }: { dict: Dictionary; locale: s
       <Field label={f.name} name="name" required autoComplete="name" />
       <Field label={f.phone} name="phone" type="tel" required autoComplete="tel" />
 
-      <Field label={f.website} name="website" type="url" optionalLabel={f.optional} autoComplete="url" placeholder="www." />
+      <Field label={f.website} name="website" optionalLabel={f.optional} autoComplete="url" inputMode="url" placeholder={f.websitePlaceholder} />
       <Field label={f.cities} name="cities" optionalLabel={f.optional} />
       <Field label={f.taxis} name="taxis" optionalLabel={f.optional} inputMode="numeric" />
 
@@ -116,7 +116,7 @@ function Field({
   required?: boolean;
   optionalLabel?: string;
   autoComplete?: string;
-  inputMode?: "numeric" | "text";
+  inputMode?: "numeric" | "text" | "url";
   placeholder?: string;
 }) {
   return (
